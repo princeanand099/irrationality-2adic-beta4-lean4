@@ -19,7 +19,7 @@ Formalizes Sections 3 and 4 (everything except the final PNT substitution in Pro
 *Irrationality of the 2-adic Dirichlet beta value β₂(4)* (December 2026):
 1. Rational functions `R_rat` (Eq. 3.1), `G_rat` (Eq. 4.1), `F_rat` (Eq. 4.3).
 2. Formal power series `G_series`, `F_series` in `PowerSeries ℚ`.
-3. Partial fraction coefficients `c_coeff` via Lemma 4.1, partial fraction identity (Eq. 3.2),
+3. Partial fraction coefficients `c_coeff` via Lemma 4.1, Laurent-decomposition identity (Eq. 3.2),
    and reflection symmetry / residue vanishing (Lemma 3.1, Eqs. 3.3–3.4).
 4. Linear form coefficients `A_n`, `B_n` (Eq. 3.7) and multipliers `Dtilde`, `e2`, `M_n` (Eqs. 4.4–4.6).
 5. Denominator control at odd primes `p > n` (Lemma 4.2), odd primes `3 ≤ p ≤ n` (Lemma 4.3),
