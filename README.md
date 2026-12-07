@@ -2,7 +2,10 @@
 
 Prince Anand · December 2026
 
-The Kubota–Leopoldt 2-adic Dirichlet beta value $\beta_2(4) = L_2(4, \mathbf{1}) = \lim_{r \to \infty} \beta(4 - 2^r) \in \mathbb{Q}_2$ is irrational, and its 2-adic irrationality measure satisfies $\mu(\beta_2(4)) \le \frac{20 \log 2}{8 \log 2 - 5} < 25.4284$. The proof identifies $W_2 := \int_{\mathbb{Z}_2} (4t + 1)^{-3}\,dt = 6\beta_2(4)$ and integrates symmetric rational functions $R_n(4t)$ against the Volkenborn integral to obtain linear forms $S_n = A_n W_2 + B_n$ in $W_2$ and $1$. Double-zero cancellation at $u = -4(j - m)$ removes all odd primes $p > n$ from the denominator of $B_n$, while a generating-function and Stirling-number analysis determines $v_2(S_n) = 5n + 3v_2(n!)$ for every $n \ge 1$.
+We prove in Lean 4 that the Kubota–Leopoldt 2-adic Dirichlet beta value $\beta_2(4) = L_2(4, \mathbf{1}) = \lim_{r \to \infty} \beta(4 - 2^r) \in \mathbb{Q}_2$ is irrational and satisfies the 2-adic irrationality measure bound
+$$\mu(\beta_2(4)) \le \frac{20 \log 2}{8 \log 2 - 5} < 25.4284.$$
+
+The proof expresses $W_2 = 6\beta_2(4)$ as a Volkenborn integral on $\mathbb{Z}_2$, constructs linear forms $S_n = A_n W_2 + B_n$ from symmetric rational functions $R_n(4t)$, controls denominators via double-zero cancellation at odd primes $p > n$ together with the Prime Number Theorem for $\theta(n)$, and determines $v_2(S_n) = 5n + 3v_2(n!)$ via a generating-function and Stirling-number argument.
 
 ## Lean formalization
 
