@@ -10,7 +10,7 @@ import Irrationality2adicBeta4.Section5GeneratingFunction
 This module combines the four pillars:
 1. `Section2Volkenborn` (Volkenborn integral, `W2`, `β₂(4)` limit, Lemma 2.1, Lemma 2.3)
 2. `PrimeNumberTheorem` (`pnt_theta_upper`)
-3. `Section3And4Algebra` (partial fractions, `A_n`, `B_n`, `M_n`, `a_int`, `b_int`, bounds)
+3. `Section3And4Algebra` (Laurent decomposition, `A_n`, `B_n`, `M_n`, `a_int`, `b_int`, bounds)
 4. `Section5GeneratingFunction` (`volkPoly`, `Q_n`, `U_series`, `u_coeff`, 2-adic valuation bounds)
 
 to prove:
