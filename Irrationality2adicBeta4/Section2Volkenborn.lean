@@ -607,7 +607,7 @@ lemma strictDiffZ2_rational (P Q : Polynomial ℚ_[2])
   strictDiffZ2_div (strictDiffZ2_polynomial P) (strictDiffZ2_polynomial Q) hQ
 
 /-- `C¹`-completeness for series: if `g r ∈ C¹(ℤ₂)` with `c1Norm (g r) → 0`, then
-    `t ↦ ∑' r, g r t` lies in `C¹(ℤ₂)`, its partial sums converge to it in `c1Norm`,
+    `t ↦ ∑' r, g r t` lies in `C¹(ℤ₂)`, its finite prefix sums converge to it in `c1Norm`,
     and `c1Norm (∑' r, g r) ≤ C` whenever `∀ r, c1Norm (g r) ≤ C`. -/
 lemma strictDiffZ2_tsum {g : ℕ → ℤ_[2] → ℚ_[2]} (hg : ∀ r, StrictDiffZ2 (g r))
     (htend : Tendsto (fun r => c1Norm (g r)) atTop (nhds 0)) :
