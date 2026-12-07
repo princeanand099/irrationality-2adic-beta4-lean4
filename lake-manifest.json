@@ -85,7 +85,7 @@
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
-   "rev": "dce0ad79c486cb1fb504af04f953c34661c5cac0f7658",
+   "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
    "name": "Qq",
    "manifestFile": "lake-manifest.json",
    "inputRev": "master",
@@ -111,6 +111,6 @@
    "inputRev": "v4.35.0",
    "inherited": true,
    "configFile": "lakefile.toml"}],
- "name": "ConformalQNEC",
+ "name": "Irrationality2adicBeta4",
  "lakeDir": ".lake",
  "fixedToolchain": false}
