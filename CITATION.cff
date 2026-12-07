@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "Irrationality of the 2-adic Dirichlet beta value beta_2(4) (Lean 4 Formalization)"
+authors:
+  - family-names: "Anand"
+    given-names: "Prince"
+date-released: 2026-12-07
+license: "Apache-2.0"
+repository-code: "https://github.com/princeanand099/irrationality-2adic-beta4-lean4"
