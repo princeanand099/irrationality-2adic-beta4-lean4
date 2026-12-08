@@ -9,7 +9,9 @@ The proof expresses $W_2 = 6\beta_2(4)$ as a Volkenborn integral on $\mathbb{Z}_
 
 ## Lean formalization
 
-The Lean 4 development (pinned to `v4.35.0` in `lean-toolchain`, with Mathlib4 and `leanprover/comparator` pinned in `lakefile.toml`) formalizes Theorem 1.1 with no hypotheses and no external axioms, including self-contained proofs of $C^1(\mathbb{Z}_2)$ Volkenborn integration and the Prime Number Theorem for Chebyshev's $\theta(n)$.
+The Lean 4 development (pinned to `v4.35.0` in `lean-toolchain`, with Mathlib4 and `leanprover/comparator` pinned in `lakefile.toml`) formalizes Theorem 1.1 of the accompanying manuscript ([PDF](Irrationality2adicBeta4.pdf), [LaTeX](irrationality_2adic_beta4.tex)) with no hypotheses and no external axioms, including self-contained proofs of $C^1(\mathbb{Z}_2)$ Volkenborn integration and the Prime Number Theorem for Chebyshev's $\theta(n)$.
+
+*Note on the manuscript:* Because the Lean 4 formalization was completed after the manuscript was originally drafted, the accompanying PDF/LaTeX write-up may still contain minor repairable errors or discrepancies relative to the formal proof. The manuscript has been synced to the Lean formalization as closely as possible, and community pull requests to further align the exposition with the formal proof are welcome.
 
 | Manuscript Result | Lean Declaration | Module |
 | :--- | :--- | :--- |
