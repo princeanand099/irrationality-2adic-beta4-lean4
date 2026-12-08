@@ -2,6 +2,7 @@ name = "Irrationality2adicBeta4"
 version = "0.1.0"
 keywords = ["math"]
 defaultTargets = ["Irrationality2adicBeta4"]
+allowNonModules = true
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
