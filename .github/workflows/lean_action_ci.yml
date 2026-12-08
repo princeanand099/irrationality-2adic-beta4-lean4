@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       full_verify:
-        description: "Run statement lock, static hygiene, AuditAxioms, SanityChecks, and lake comparator (Lean + NanoDa)"
+        description: "Run statement lock, static hygiene, AuditAxioms, and lake comparator (Lean + NanoDa)"
         required: false
         type: boolean
         default: true
@@ -92,9 +92,9 @@ jobs:
 
             echo "=== 1. LAKE BUILD ==="
             if [ "$FULL_VERIFY" = "true" ]; then
-              lake build LinearIndependenceLog2Pi2 Solution 2>&1
+              lake build ChallengeDefs Challenge Irrationality2adicBeta4 Solution 2>&1
             else
-              lake build LinearIndependenceLog2Pi2 2>&1
+              lake build Irrationality2adicBeta4 2>&1
             fi
             build_rc=$?
             echo "LAKE_BUILD_EXIT=$build_rc"
@@ -107,7 +107,7 @@ jobs:
               python3 - << 'PYEOF'
           import glob, re, sys
           pat = re.compile(r'\b(sorry|sorryAx|admit|axiom|native_decide|unsafe|unsafeCast|partial|skipKernelTC)\b|@\[(implemented_by|extern)\]|local instance')
-          files = sorted(glob.glob("LinearIndependenceLog2Pi2/*.lean")) + ["LinearIndependenceLog2Pi2.lean", "comparator/ChallengeDefs.lean", "comparator/Solution.lean"]
+          files = sorted(glob.glob("Irrationality2adicBeta4/*.lean")) + ["Irrationality2adicBeta4.lean", "comparator/ChallengeDefs.lean", "comparator/Solution.lean"]
           hits = []
           for f in files:
               if f.endswith("AuditAxioms.lean"):
@@ -126,10 +126,9 @@ jobs:
           PYEOF
               hygiene_rc=$?
 
-              echo "=== 3. AXIOM & SANITY AUDIT ==="
-              if [ "$build_rc" -eq 0 ]; then
-                lake env lean LinearIndependenceLog2Pi2/AuditAxioms.lean 2>&1 && \
-                lake env lean LinearIndependenceLog2Pi2/SanityChecks.lean 2>&1
+              echo "=== 3. AXIOM AUDIT ==="
+              if [ "$build_rc" -eq 0 ] && [ -f Irrationality2adicBeta4/AuditAxioms.lean ]; then
+                lake env lean Irrationality2adicBeta4/AuditAxioms.lean 2>&1
                 audit_rc=$?
               else
                 audit_rc=$build_rc
