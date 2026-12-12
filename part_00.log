@@ -1,0 +1,53 @@
+COMMIT=4ac396837979a59472f49127bd6653b7f52cc36e
+TIMESTAMP=2026-12-12T14:59:29Z
+=== 0. STATEMENT LOCK ===
+comparator/ChallengeDefs.lean: OK
+comparator/Challenge.lean: OK
+comparator.json: OK
+=== 1. LAKE BUILD ===
+⚠ [2504/2952] Replayed Challenge
+warning: comparator/Challenge.lean:20:8: declaration uses `sorry`
+Build completed successfully (3928 jobs).
+LAKE_BUILD_EXIT=0
+=== 2. STATIC HYGIENE CHECK ===
+HYGIENE_CHECK_PASSED (0 forbidden constructs)
+=== 3. AXIOM AUDIT ===
+'Irrationality2adicBeta4.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.W2_irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.W2_irrationality_measure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.isTwoAdicIrrationalityExponent_W2_of_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Irrationality2adicBeta4.mu_bound_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.prop_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.prop_4_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.prop_4_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.prop_5_5_S_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.prop_5_5_asymp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.linear_form_eq_and_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.volkenbornInt_poly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.pnt_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.pnt_theta_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.beta2At4Seq_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.W2_eq_six_mul_beta2At4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Irrationality2adicBeta4.twoAdicIrrationalityMeasure_beta2At4_eq_W2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Irrationality2adicBeta4.irrational_beta2At4_of_W2' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== 4. LAKE COMPARATOR (DEFAULT LEAN + NANODA) ===
+Running lake comparator with default Lean kernel + NanoDa (/home/runner/.elan/toolchains/leanprover--lean4---v4.35.0/bin/nanoda_bin)
+Resolving dependencies
+Building Challenge
+⚠ [2504/2505] Replayed Challenge
+warning: comparator/Challenge.lean:20:8: declaration uses `sorry`
+Build completed successfully (2505 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Irrationality2adicBeta4.theorem_1_1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (3924 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Irrationality2adicBeta4.theorem_1_1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LAKE_COMPARATOR_EXIT=0
